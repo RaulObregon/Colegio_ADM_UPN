@@ -1,0 +1,28 @@
+table{
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+th{
+  background-color: #3d8fe6;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+td{
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tr:nth-child(even){
+  background-color: #f8fbff;
+}
+
+tr:hover{
+  background-color: #eaf4ff;
+}

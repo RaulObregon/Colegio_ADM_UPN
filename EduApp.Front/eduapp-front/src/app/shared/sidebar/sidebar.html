@@ -1,0 +1,12 @@
+<h2 class="logo">EduApp</h2>
+
+<ul class="menu">
+  <li *ngFor="let item of modulos">
+    <a
+      [routerLink]="item.ruta"
+      routerLinkActive="active"
+      class="menu-item">
+      {{ item.nombre }}
+    </a>
+  </li>
+</ul>

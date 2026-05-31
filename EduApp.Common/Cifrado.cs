@@ -1,0 +1,10 @@
+namespace EduApp.Common;
+
+public static class Cifrado
+{
+    public static string HashPassword(string password) =>
+        BCrypt.Net.BCrypt.HashPassword(password);
+
+    public static bool VerificarPassword(string password, string hash) =>
+        BCrypt.Net.BCrypt.Verify(password, hash);
+}

@@ -1,0 +1,6 @@
+@EduApp.API_HostAddress = http://localhost:5022
+
+GET {{EduApp.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

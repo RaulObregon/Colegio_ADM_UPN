@@ -1,0 +1,37 @@
+<div class="login-container">
+
+  <mat-card class="login-card">
+
+    <h1>EduApp</h1>
+
+    <p>Plataforma Educativa Primaria</p>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Correo</mat-label>
+
+      <input
+        matInput
+        [(ngModel)]="username">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Contraseña</mat-label>
+
+      <input
+        matInput
+        type="password"
+        [(ngModel)]="password">
+    </mat-form-field>
+
+    <button
+      mat-raised-button
+      color="primary"
+      (click)="login()">
+
+      Ingresar
+
+    </button>
+
+  </mat-card>
+
+</div>

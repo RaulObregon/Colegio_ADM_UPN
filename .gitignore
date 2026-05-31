@@ -1,0 +1,82 @@
+# ==========================================
+# EduApp - .gitignore
+# .NET 8 + Angular + SQL Server
+# ==========================================
+
+# ============ Documentación Local / IA ============
+claude.md
+
+# ============ .NET / C# ============
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vs/
+bin/
+obj/
+out/
+*.log
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Paquetes NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+NuGetFallbackFolder
+
+# Publicación
+**/publish/
+**/PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+
+**/secrets.json
+**/*.pfx
+**/*.p12
+**/*.key
+**/*.pem
+
+# ============ Angular / Node ============
+node_modules/
+dist/
+.angular/
+.sass-cache/
+*.js.map
+*.css.map
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+.env.development
+.env.production
+
+# ============ IDEs ============
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============ SQL Server ============
+*.mdf
+*.ldf
+*.ndf
+
+# ============ Cobertura y Tests ============
+coverage/
+TestResults/
+*.trx
+*.coveragexml

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="EduApp.API/EduApp.API.csproj" />
+  <Project Path="EduApp.Common/EduApp.Common.csproj" />
+  <Project Path="EduApp.DAL/EduApp.DAL.csproj" />
+  <Project Path="EduApp.DTO/EduApp.DTO.csproj" />
+  <Project Path="EduApp.Entity/EduApp.Entity.csproj" />
+  <Project Path="EduApp.SER/EduApp.SER.csproj" />
+</Solution>

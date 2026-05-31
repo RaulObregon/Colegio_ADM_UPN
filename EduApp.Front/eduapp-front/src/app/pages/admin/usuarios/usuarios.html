@@ -1,0 +1,31 @@
+<h1>Usuarios</h1>
+
+<table border="1">
+
+  <thead>
+
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Apellido</th>
+      <th>Correo</th>
+      <th>Rol</th>
+    </tr>
+
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let u of usuarios">
+
+      <td>{{ u.id }}</td>
+      <td>{{ u.nombre }}</td>
+      <td>{{ u.apellido }}</td>
+      <td>{{ u.correo }}</td>
+      <td>{{ u.rol }}</td>
+
+    </tr>
+
+  </tbody>
+
+</table>

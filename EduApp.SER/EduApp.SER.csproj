@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\EduApp.DAL\EduApp.DAL.csproj" />
+    <ProjectReference Include="..\EduApp.Entity\EduApp.Entity.csproj" />
+    <ProjectReference Include="..\EduApp.DTO\EduApp.DTO.csproj" />
+    <ProjectReference Include="..\EduApp.Common\EduApp.Common.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
